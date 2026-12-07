@@ -12,7 +12,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: lowlighter/metrics@latest
+      - uses: mjun0812/github-metrics@v5.0.6
         with:
           # Your GitHub token
           # The following scopes are required:
@@ -23,7 +23,7 @@ jobs:
           #  - read:packages (for some packages related data)
           #  - repo          (optional, if you want to include private repositories)
           token: ${{ secrets.METRICS_TOKEN }}
-
+          filename: github-metrics-preview.svg
           # Options
           user: Mythos
           template: classic
